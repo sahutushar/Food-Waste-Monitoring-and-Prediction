@@ -1,0 +1,10 @@
+# Normalize line endings for all text files to LF on commit
+* text=auto eol=lf
+
+# Force binary files to never be normalized
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.keras binary
+*.pkl binary

@@ -1,0 +1,61 @@
+# ── Environment & Secrets ─────────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+.env.production
+
+# ── Next.js Build Output ──────────────────────────────────────────────────────
+.next/
+out/
+
+# ── Node ──────────────────────────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ── TypeScript Build Info ─────────────────────────────────────────────────────
+tsconfig.tsbuildinfo
+*.tsbuildinfo
+
+# ── Drizzle Migrations (generated) ───────────────────────────────────────────
+drizzle/
+
+# ── PWA Auto-generated Files ──────────────────────────────────────────────────
+public/sw.js
+public/sw.js.map
+public/workbox-*.js
+public/workbox-*.js.map
+
+# ── ML Model Binary Files (too large for GitHub) ─────────────────────────────
+ml-service/model/*.keras
+ml-service/model/*.pkl
+ml-service/model/real_logs.csv
+
+# ── Food Classification Dataset (large image dataset) ────────────────────────
+Food Classification dataset/
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# ── Jupyter Notebook Checkpoints ─────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── OS & Editor ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo

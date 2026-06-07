@@ -1,0 +1,13 @@
+# This file keeps the model/ directory tracked by git.
+# The actual model files (.keras, .pkl) are excluded via .gitignore
+# because they are large binary files (up to 14MB each).
+#
+# To generate the models, run from the ml-service/ directory:
+#
+#   Train LSTM demand + waste models:
+#   python train.py
+#
+#   Train MobileNetV2 vision model (requires Food Classification dataset/):
+#   python train_vision.py
+#
+# Pre-trained models can also be downloaded from the project releases page.

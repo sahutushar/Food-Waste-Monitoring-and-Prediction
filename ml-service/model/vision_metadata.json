@@ -1,0 +1,250 @@
+{
+  "model": "MobileNetV2 transfer learning",
+  "img_size": 160,
+  "num_classes": 34,
+  "class_names": [
+    "Baked Potato",
+    "Crispy Chicken",
+    "Donut",
+    "Fries",
+    "Hot Dog",
+    "Sandwich",
+    "Taco",
+    "Taquito",
+    "apple_pie",
+    "burger",
+    "butter_naan",
+    "chai",
+    "chapati",
+    "cheesecake",
+    "chicken_curry",
+    "chole_bhature",
+    "dal_makhani",
+    "dhokla",
+    "fried_rice",
+    "ice_cream",
+    "idli",
+    "jalebi",
+    "kaathi_rolls",
+    "kadai_paneer",
+    "kulfi",
+    "masala_dosa",
+    "momos",
+    "omelette",
+    "paani_puri",
+    "pakode",
+    "pav_bhaji",
+    "pizza",
+    "samosa",
+    "sushi"
+  ],
+  "val_accuracy": 0.7526,
+  "top5_accuracy": 0.9505,
+  "val_loss": 0.8604,
+  "waste_map": {
+    "Baked Potato": {
+      "wasteLevel": "Medium",
+      "wasteRange": "10-20%",
+      "avgWastePct": 15,
+      "recommendation": "Moderate waste risk. Track daily consumption and adjust prep quantities by 10-20%."
+    },
+    "Crispy Chicken": {
+      "wasteLevel": "Medium",
+      "wasteRange": "12-22%",
+      "avgWastePct": 17,
+      "recommendation": "Moderate waste risk. Track daily consumption and adjust prep quantities by 10-20%."
+    },
+    "Donut": {
+      "wasteLevel": "Low",
+      "wasteRange": "5-15%",
+      "avgWastePct": 10,
+      "recommendation": "Low waste risk. Current preparation levels are acceptable. Maintain and monitor."
+    },
+    "Fries": {
+      "wasteLevel": "Medium",
+      "wasteRange": "12-22%",
+      "avgWastePct": 17,
+      "recommendation": "Moderate waste risk. Track daily consumption and adjust prep quantities by 10-20%."
+    },
+    "Hot Dog": {
+      "wasteLevel": "Medium",
+      "wasteRange": "10-20%",
+      "avgWastePct": 15,
+      "recommendation": "Moderate waste risk. Track daily consumption and adjust prep quantities by 10-20%."
+    },
+    "Sandwich": {
+      "wasteLevel": "Medium",
+      "wasteRange": "8-18%",
+      "avgWastePct": 13,
+      "recommendation": "Moderate waste risk. Track daily consumption and adjust prep quantities by 10-20%."
+    },
+    "Taco": {
+      "wasteLevel": "Medium",
+      "wasteRange": "10-20%",
+      "avgWastePct": 15,
+      "recommendation": "Moderate waste risk. Track daily consumption and adjust prep quantities by 10-20%."
+    },
+    "Taquito": {
+      "wasteLevel": "Medium",
+      "wasteRange": "10-20%",
+      "avgWastePct": 15,
+      "recommendation": "Moderate waste risk. Track daily consumption and adjust prep quantities by 10-20%."
+    },
+    "apple_pie": {
+      "wasteLevel": "Low",
+      "wasteRange": "5-15%",
+      "avgWastePct": 10,
+      "recommendation": "Low waste risk. Current preparation levels are acceptable. Maintain and monitor."
+    },
+    "burger": {
+      "wasteLevel": "Medium",
+      "wasteRange": "10-20%",
+      "avgWastePct": 15,
+      "recommendation": "Moderate waste risk. Track daily consumption and adjust prep quantities by 10-20%."
+    },
+    "butter_naan": {
+      "wasteLevel": "Medium",
+      "wasteRange": "10-25%",
+      "avgWastePct": 17,
+      "recommendation": "Moderate waste risk. Track daily consumption and adjust prep quantities by 10-20%."
+    },
+    "chai": {
+      "wasteLevel": "Low",
+      "wasteRange": "5-10%",
+      "avgWastePct": 7,
+      "recommendation": "Low waste risk. Current preparation levels are acceptable. Maintain and monitor."
+    },
+    "chapati": {
+      "wasteLevel": "Medium",
+      "wasteRange": "10-22%",
+      "avgWastePct": 16,
+      "recommendation": "Moderate waste risk. Track daily consumption and adjust prep quantities by 10-20%."
+    },
+    "cheesecake": {
+      "wasteLevel": "Low",
+      "wasteRange": "5-15%",
+      "avgWastePct": 10,
+      "recommendation": "Low waste risk. Current preparation levels are acceptable. Maintain and monitor."
+    },
+    "chicken_curry": {
+      "wasteLevel": "High",
+      "wasteRange": "20-40%",
+      "avgWastePct": 30,
+      "recommendation": "High waste risk. Prepare in smaller batches and monitor closely. Consider reducing prep by 25-35%."
+    },
+    "chole_bhature": {
+      "wasteLevel": "High",
+      "wasteRange": "22-38%",
+      "avgWastePct": 30,
+      "recommendation": "High waste risk. Prepare in smaller batches and monitor closely. Consider reducing prep by 25-35%."
+    },
+    "dal_makhani": {
+      "wasteLevel": "High",
+      "wasteRange": "20-38%",
+      "avgWastePct": 29,
+      "recommendation": "High waste risk. Prepare in smaller batches and monitor closely. Consider reducing prep by 25-35%."
+    },
+    "dhokla": {
+      "wasteLevel": "Medium",
+      "wasteRange": "12-25%",
+      "avgWastePct": 18,
+      "recommendation": "Moderate waste risk. Track daily consumption and adjust prep quantities by 10-20%."
+    },
+    "fried_rice": {
+      "wasteLevel": "High",
+      "wasteRange": "30-45%",
+      "avgWastePct": 37,
+      "recommendation": "High waste risk. Prepare in smaller batches and monitor closely. Consider reducing prep by 25-35%."
+    },
+    "ice_cream": {
+      "wasteLevel": "Low",
+      "wasteRange": "5-12%",
+      "avgWastePct": 8,
+      "recommendation": "Low waste risk. Current preparation levels are acceptable. Maintain and monitor."
+    },
+    "idli": {
+      "wasteLevel": "High",
+      "wasteRange": "25-40%",
+      "avgWastePct": 32,
+      "recommendation": "High waste risk. Prepare in smaller batches and monitor closely. Consider reducing prep by 25-35%."
+    },
+    "jalebi": {
+      "wasteLevel": "Medium",
+      "wasteRange": "15-28%",
+      "avgWastePct": 21,
+      "recommendation": "Moderate waste risk. Track daily consumption and adjust prep quantities by 10-20%."
+    },
+    "kaathi_rolls": {
+      "wasteLevel": "Medium",
+      "wasteRange": "12-25%",
+      "avgWastePct": 18,
+      "recommendation": "Moderate waste risk. Track daily consumption and adjust prep quantities by 10-20%."
+    },
+    "kadai_paneer": {
+      "wasteLevel": "High",
+      "wasteRange": "20-35%",
+      "avgWastePct": 27,
+      "recommendation": "High waste risk. Prepare in smaller batches and monitor closely. Consider reducing prep by 25-35%."
+    },
+    "kulfi": {
+      "wasteLevel": "Low",
+      "wasteRange": "5-12%",
+      "avgWastePct": 8,
+      "recommendation": "Low waste risk. Current preparation levels are acceptable. Maintain and monitor."
+    },
+    "masala_dosa": {
+      "wasteLevel": "High",
+      "wasteRange": "25-40%",
+      "avgWastePct": 32,
+      "recommendation": "High waste risk. Prepare in smaller batches and monitor closely. Consider reducing prep by 25-35%."
+    },
+    "momos": {
+      "wasteLevel": "Medium",
+      "wasteRange": "15-28%",
+      "avgWastePct": 21,
+      "recommendation": "Moderate waste risk. Track daily consumption and adjust prep quantities by 10-20%."
+    },
+    "omelette": {
+      "wasteLevel": "Medium",
+      "wasteRange": "10-20%",
+      "avgWastePct": 15,
+      "recommendation": "Moderate waste risk. Track daily consumption and adjust prep quantities by 10-20%."
+    },
+    "paani_puri": {
+      "wasteLevel": "Medium",
+      "wasteRange": "18-32%",
+      "avgWastePct": 25,
+      "recommendation": "Moderate waste risk. Track daily consumption and adjust prep quantities by 10-20%."
+    },
+    "pakode": {
+      "wasteLevel": "Medium",
+      "wasteRange": "15-30%",
+      "avgWastePct": 22,
+      "recommendation": "Moderate waste risk. Track daily consumption and adjust prep quantities by 10-20%."
+    },
+    "pav_bhaji": {
+      "wasteLevel": "High",
+      "wasteRange": "20-35%",
+      "avgWastePct": 27,
+      "recommendation": "High waste risk. Prepare in smaller batches and monitor closely. Consider reducing prep by 25-35%."
+    },
+    "pizza": {
+      "wasteLevel": "Medium",
+      "wasteRange": "10-22%",
+      "avgWastePct": 16,
+      "recommendation": "Moderate waste risk. Track daily consumption and adjust prep quantities by 10-20%."
+    },
+    "samosa": {
+      "wasteLevel": "Medium",
+      "wasteRange": "15-28%",
+      "avgWastePct": 21,
+      "recommendation": "Moderate waste risk. Track daily consumption and adjust prep quantities by 10-20%."
+    },
+    "sushi": {
+      "wasteLevel": "Low",
+      "wasteRange": "8-18%",
+      "avgWastePct": 13,
+      "recommendation": "Low waste risk. Current preparation levels are acceptable. Maintain and monitor."
+    }
+  }
+}

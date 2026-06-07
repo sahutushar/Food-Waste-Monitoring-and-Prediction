@@ -1,0 +1,17 @@
+{
+  "name": "FoodSense AI",
+  "short_name": "FoodSense",
+  "description": "AI-powered food waste monitoring system",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#ffffff",
+  "orientation": "portrait-primary",
+  "start_url": "/dashboard",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}

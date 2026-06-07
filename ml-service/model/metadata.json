@@ -1,0 +1,31 @@
+{
+  "features": [
+    "total_orders",
+    "avg_checkout_price",
+    "avg_base_price",
+    "emailer_promotions",
+    "homepage_features",
+    "price_discount",
+    "discount_pct",
+    "orders_lag1",
+    "orders_lag2",
+    "orders_rolling3"
+  ],
+  "waste_features": [
+    "total_orders",
+    "avg_checkout_price",
+    "discount_pct",
+    "emailer_promotions"
+  ],
+  "target": "total_orders",
+  "seq_len": 4,
+  "mae": 1246.73,
+  "rmse": 1518.32,
+  "mape": 54.82,
+  "weekly_stats": {
+    "mean_orders": 3552.1,
+    "std_orders": 1899.2,
+    "min_orders": 757.0,
+    "max_orders": 16809.0
+  }
+}

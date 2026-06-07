@@ -1,0 +1,14 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Model binaries (large files — train locally or download from releases)
+model/*.keras
+model/*.pkl
+model/real_logs.csv
